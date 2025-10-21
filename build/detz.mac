@@ -1,0 +1,4 @@
+/calor/setWorldR 80 mm
+/calor/setAbsRad 60 mm
+/gun/energy 0.511 MeV
+/control/loop scanz.mac size 25 650 25

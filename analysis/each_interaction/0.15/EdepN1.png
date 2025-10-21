@@ -1,0 +1,47 @@
+{
+//========= Macro generated from object: Edep_N1/Energy Deposition 1st Scatter
+//========= by ROOT version6.34.02
+   
+   TH1I *Edep_N1__1 = new TH1I("Edep_N1__1","Energy Deposition 1st Scatter",25,0,0.55);
+   Edep_N1__1->SetBinContent(1,347);
+   Edep_N1__1->SetBinContent(2,240);
+   Edep_N1__1->SetBinContent(3,101);
+   Edep_N1__1->SetBinContent(4,1);
+   Edep_N1__1->SetBinContent(5,48);
+   Edep_N1__1->SetBinContent(6,33);
+   Edep_N1__1->SetBinContent(7,67);
+   Edep_N1__1->SetEntries(837);
+   
+   TPaveStats *ptstats = new TPaveStats(0.78,0.775,0.98,0.935,"brNDC");
+   ptstats->SetName("stats");
+   ptstats->SetBorderSize(1);
+   ptstats->SetFillColor(0);
+   ptstats->SetTextAlign(12);
+   ptstats->SetTextFont(42);
+   TText *ptstats_LaTex = ptstats->AddText("Edep_N1");
+   ptstats_LaTex->SetTextSize(0.0368);
+   ptstats_LaTex = ptstats->AddText("Entries = 837    ");
+   ptstats_LaTex = ptstats->AddText("Mean  = 0.04226");
+   ptstats_LaTex = ptstats->AddText("Std Dev   = 0.04263");
+   ptstats->SetOptStat(1111);
+   ptstats->SetOptFit(0);
+   ptstats->Draw();
+   Edep_N1__1->GetListOfFunctions()->Add(ptstats);
+   ptstats->SetParent(Edep_N1__1);
+
+   Int_t ci;      // for color index setting
+   TColor *color; // for color definition with alpha
+   ci = TColor::GetColor("#0000ff");
+   Edep_N1__1->SetLineColor(ci);
+   Edep_N1__1->SetLineWidth(3);
+   Edep_N1__1->GetXaxis()->SetTitle("Energy Deposition [MeV]");
+   Edep_N1__1->GetXaxis()->SetLabelFont(42);
+   Edep_N1__1->GetXaxis()->SetTitleOffset(1);
+   Edep_N1__1->GetXaxis()->SetTitleFont(42);
+   Edep_N1__1->GetYaxis()->SetLabelFont(42);
+   Edep_N1__1->GetYaxis()->SetTitleFont(42);
+   Edep_N1__1->GetZaxis()->SetLabelFont(42);
+   Edep_N1__1->GetZaxis()->SetTitleOffset(1);
+   Edep_N1__1->GetZaxis()->SetTitleFont(42);
+   Edep_N1__1->Draw("");
+}

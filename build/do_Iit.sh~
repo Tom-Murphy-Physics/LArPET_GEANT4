@@ -1,0 +1,36 @@
+ #!/bin/bash/
+
+./PETLAr detz.mac
+mv *.root 10keV
+cd ../analysis/
+rm files_file.txt
+ls ../build/10keV/ >> files_file.txt
+root -b -q -l interaction_study.c bg
+rm file_list.txt
+ls *.root >> file_list.txt
+root -q -l write_eI/write_enum1.C
+root -q -l write_eI/write_enum2.C
+root -q -l write_eI/write_enum3.C
+root -q -l write_eI/write_enum4.C
+root -q -l write_eI/write_numeion1.C
+root -q -l write_eI/write_numeion2.C
+root -q -l write_eI/write_numeion3.C
+root -q -l write_eI/write_numeion4.C
+root -q -l write_eI/write_pen_depth1.C
+root -q -l write_eI/write_pen_depth2.C
+root -q -l write_eI/write_pen_depth3.C
+root -q -l write_eI/write_pen_depth4.C
+rm -rf file_names_dir
+mkdir file_names_dir
+mv file*.txt file_names_dir
+mv *.txt each_interaction/10keV
+cd each_interaction/10keV
+root -q -l plot_attach.C
+root -q -l plot_chargepp.C
+root -q -l plot_ed.C
+root -q -l plot_enum.C
+root -q -l plot_numeion.C
+root -q -l plot_pen_debgpth.C
+root -q -l plot_qpp.C
+cd ../../../build/
+
